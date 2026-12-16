@@ -1,11 +1,11 @@
-# TryHackMe Account Integrity Reports
+# TryHackMe Accounts Showing Strong Indicators of Cheating
 
-This repository tracks documented concerns about possible rule violations on TryHackMe, particularly automation and coordinated use of multiple accounts. A report is a request for review, **not a finding that a user cheated**.
+This page lists TryHackMe accounts for which we have observed strong indicators of unauthorized automation or coordinated use of multiple accounts. Each entry identifies the account, the behavior observed, and the public evidence. Account status records whether the profile currently appears active or inactive.
 
-## Accounts under review
+## Accounts
 
-| TryHackMe account | Observed behavior | Public evidence | Status |
+| TryHackMe account | Observed behavior | Public evidence | Account status |
 | --- | --- | --- | --- |
-| _No reports published yet_ | — | — | — |
+| _No accounts listed yet_ | — | — | — |
 
 Corrections or evidence can be proposed through a pull request. Publication and changes to this repository remain under the owner's control.
