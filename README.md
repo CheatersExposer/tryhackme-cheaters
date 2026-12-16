@@ -1,6 +1,8 @@
 # TryHackMe Cheaters
 
-We publish public activity patterns that we believe warrant scrutiny by TryHackMe. The figures below are observations from TryHackMe's public yearly activity API, not a finding that either account used automation or broke a rule. The API reports daily counts by category, but does not provide timestamps, session duration, or the method behind each event. Repeated days above 150 activity events are used here to identify patterns for closer review; this threshold is not proof of cheating.
+We are publishing this list because, in our view, TryHackMe has not responded consistently or effectively to accounts showing strong indicators of cheating. The purpose is to put the observed behavior under public scrutiny and press TryHackMe to investigate and act. We also question whether similar cases receive different treatment; the public evidence alone cannot establish why that happens.
+
+The entries focus on indicators of unauthorized automation or coordinated use of multiple accounts. Each entry links the account to the behavior observed and the public evidence. Account status records whether the profile currently appears active or inactive.
 
 ## Accounts
 
