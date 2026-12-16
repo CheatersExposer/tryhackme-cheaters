@@ -1,4 +1,4 @@
-# TryHackMe Accounts Showing Strong Indicators of Cheating
+# TryHackMe Cheaters
 
 This page lists TryHackMe accounts for which we have observed strong indicators of unauthorized automation or coordinated use of multiple accounts. Each entry identifies the account, the behavior observed, and the public evidence. Account status records whether the profile currently appears active or inactive.
 
